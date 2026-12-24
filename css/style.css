@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+ul {
+    list-style: none;
+}
+img {
+    max-width: 100%;
+    display: block;
+}
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #000;
+    letter-spacing: 1px;
+}
+.text-left {
+    text-align: left;
+}
+.hero {
+    position: relative;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('D:ProgGit/Беспалько/Z3/img/wawe.jpg') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+}
+.menu {
+    position: absolute;
+    top: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.menu ul {
+    display: flex;
+    gap: 40px;
+}
+.menu ul li a {
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+}
+.logo-main {
+    font-size: 120px;
+    font-weight: 700;
+    letter-spacing: 15px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.tagline {
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.about {
+    padding: 100px 0;
+    background-color: #fff;
+}
+.text-columns {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+}
+.text-columns .col {
+    flex: 1;
+}
+
+.text-columns p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #555;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+.conquer {
+    padding: 100px 0;
+    background-color: #f4f4f4; 
+}
+.conquer-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.conquer-text {
+    flex: 1;
+}
+.conquer-text .section-title {
+    text-align: left;
+    margin-bottom: 30px;
+}
+.conquer-text p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+.conquer-image {
+    flex: 1;
+}
+.conquer-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.gallery {
+    padding: 80px 0;
+    background-color: #fff;
+}
+.gallery-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.gallery-item {
+    text-align: center;
+    max-width: 300px;
+}
+.gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+}
+.gallery-caption {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.pagination {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 40px;
+    line-height: 0;
+    color: #ccc;
+}
+.footer {
+    background-color: #00bfa5; 
+    padding: 60px 0;
+    text-align: center;
+    color: #0e2a3a; 
+}
+.logo-footer {
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+}
+@media (max-width: 768px) {
+    .menu ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .logo-main {
+        font-size: 60px;
+        letter-spacing: 5px;
+    }
+    .text-columns {
+        flex-direction: column;
+    }
+    .conquer-wrapper {
+        flex-direction: column;
+    }
+    .gallery-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .logo-footer {
+        font-size: 40px;
+    }
+}
+@font-face {
+    font-family: 'Raleway';
+    src: url('D:/ProgGit/Беспалько/Z3/font/Raleway-v4020-Bold.otf') format('truetype');
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url('D:/ProgGit/Беспалько/Z3/font/RobotoCondensed-Bold.ttf') format('truetype');
+}
