@@ -40,7 +40,7 @@ img {
 .hero {
     position: relative;
     height: 100vh;
-    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('D:ProgGit/Беспалько/Z3/img/wawe.jpg') no-repeat center center/cover;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('../img/wawe.jpg') no-repeat center center/cover;
     display: flex;
     flex-direction: column;
     justify-content: center;
